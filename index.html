@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GLIN ICE — Frio que dura. Negócio que funciona.</title>
+
+    <meta name="description"
+        content="GLIN ICE — garrafas, copos e coolers térmicos. Plano de viabilidade financeira completo.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="noise-layer"></div>
+
+    <div class="frost-rail">
+        <div class="frost-rail__fill" id="scrollProgress"></div>
+    </div>
+
+    <nav class="nav" id="navbar">
+
+        <a href="#vitrine" class="nav__brand">
+            GLIN<span>ICE</span>
+        </a>
+
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav__links" id="navLinks">
+            <li><a href="#vitrine">Vitrine</a></li>
+            <li><a href="#producao">Produção</a></li>
+            <li><a href="#viabilidade">Viabilidade</a></li>
+            <li><a href="#tributacao">Tributação</a></li>
+            <li><a href="#cac">CAC</a></li>
+            <li><a href="#marketing">Marketing</a></li>
+        </ul>
+
+    </nav>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="vitrine">
+
+            <div class="hero__bg">
+                <div class="hero__ice-shard shard-1"></div>
+                <div class="hero__ice-shard shard-2"></div>
+                <div class="hero__ice-shard shard-3"></div>
+            </div>
+
+            <div class="hero__content">
+
+                <p class="eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    Startup Lab · Trabalho de viabilidade
+                </p>
+
+                <h1 class="hero__title">
+                    O frio que <span>aguenta</span><br>
+                    o seu dia inteiro.
+                </h1>
+
+                <p class="hero__sub">
+                    A GLIN ICE projeta garrafas, copos e coolers térmicos para quem não abre mão
+                    de bebida gelada — do treino das 6h à trilha do fim de semana.
+                    Isolamento a vácuo, engenharia simples, preço que fecha a conta.
+                </p>
+
+                <div class="hero__actions">
+                    <a href="#produto-principal" class="btn btn--primary">
+                        Conheça o produto
+                    </a>
+
+                    <a href="#viabilidade" class="btn btn--secondary">
+                        Ver viabilidade →
+                    </a>
+                </div>
+
+                <div class="hero__showcase">
+
+                    <div class="product-hero" id="produto-principal">
+
+                        <div class="product-hero__visual">
+
+                            <!-- IMAGEM DA GARRAFA -->
+                            <img src="images/garrafa-termica-750ml.webp" alt="Garrafa térmica GLIN ICE 750ml"
+                                class="bottle-image" data-color="azul">
+
+                        </div>
+
+                        <div class="product-hero__info">
+
+                            <span class="tag">
+                                Produto principal
+                            </span>
+
+                            <h2>Garrafa Térmica GLIN ICE 750ml</h2>
+
+                            <p>
+                                Vácuo duplo, tampa flip e corpo em aço inoxidável 304.
+                                Desenvolvida para manter sua bebida gelada durante o dia.
+                            </p>
+
+                            <div class="price-row">
+                                <strong class="price">R$ 129,90</strong>
+                                <span class="price-note">
+                                    preço de lançamento
+                                </span>
+                            </div>
+
+                            <div class="hero__actions">
+                                <a href="#viabilidade" class="btn btn--primary">
+                                    Ver cálculo
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="mini-products">
+
+                    <article class="mini-card">
+
+                        <div class="mini-card__icon">
+                            <img src="images/copo-termico-473ml.webp" alt="Copo térmico GLIN ICE 473ml"
+                                data-color="azul">
+                        </div>
+
+                        <h3>Copo Térmico</h3>
+
+                        <p>
+                            473ml · mantém gelado por 10h · encaixe veicular
+                        </p>
+
+                        <span class="mini-card__price">
+                            R$ 59,90
+                        </span>
+
+                    </article>
+
+                    <article class="mini-card">
+
+                        <div class="mini-card__icon">
+                            <img src="images/cooler-termico-20l.webp" alt="Cooler térmico GLIN ICE 20L"
+                                data-color="azul">
+                        </div>
+
+                        <h3>Cooler Térmico</h3>
+
+                        <p>
+                            20L · isolamento reforçado · alça ergonômica
+                        </p>
+
+                        <span class="mini-card__price">
+                            R$ 249,90
+                        </span>
+
+                    </article>
+
+                    <article class="mini-card mini-cta">
+
+                        <h3>Toda a linha GLIN ICE</h3>
+
+                        <p>
+                            3 produtos, uma engenharia de conservação térmica
+                            pensada para o dia a dia brasileiro.
+                        </p>
+
+                        <a href="#producao" class="mini-link">
+                            Como é feito →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PRODUÇÃO ================= -->
+
+        <section class="section section--dark" id="producao">
+
+            <div class="section__head">
+
+                <p class="eyebrow eyebrow-light">
+                    Cadeia de produção
+                </p>
+
+                <h2>Da matéria-prima ao produto final</h2>
+
+                <p class="section__lead">
+                    Cada etapa da GLIN ICE tem um custo associado — é esse encadeamento
+                    que forma o preço final apresentado na seção de viabilidade.
+                </p>
+
+            </div>
+
+            <div class="chain">
+
+                <div class="chain__step">
+                    <span class="chain__num">01</span>
+
+                    <div class="chain__icon">01</div>
+
+                    <h3>Matéria-prima</h3>
+
+                    <p>
+                        Aço inoxidável 304, isolamento a vácuo,
+                        componentes em silicone e polipropileno de grau alimentício.
+                    </p>
+
+                    <span class="chain__cost">
+                        ≈ 38% do custo unitário
+                    </span>
+                </div>
+
+
+                <div class="chain__step">
+                    <span class="chain__num">02</span>
+
+                    <div class="chain__icon">02</div>
+
+                    <h3>Fabricação</h3>
+
+                    <p>
+                        Estampagem e solda do corpo em aço,
+                        aplicação do vácuo entre as paredes duplas.
+                    </p>
+
+                    <span class="chain__cost">
+                        ≈ 24% do custo unitário
+                    </span>
+                </div>
+
+
+                <div class="chain__step">
+                    <span class="chain__num">03</span>
+
+                    <div class="chain__icon">03</div>
+
+                    <h3>Montagem</h3>
+
+                    <p>
+                        Tampa, vedações e acabamento externo
+                        são integrados ao corpo.
+                    </p>
+
+                    <span class="chain__cost">
+                        ≈ 14% do custo unitário
+                    </span>
+                </div>
+
+
+                <div class="chain__step">
+                    <span class="chain__num">04</span>
+
+                    <div class="chain__icon">04</div>
+
+                    <h3>Controle de qualidade</h3>
+
+                    <p>
+                        Teste de retenção térmica, teste de vazamento
+                        e inspeção visual lote a lote.
+                    </p>
+
+                    <span class="chain__cost">
+                        ≈ 6% do custo unitário
+                    </span>
+                </div>
+
+
+                <div class="chain__step">
+                    <span class="chain__num">05</span>
+
+                    <div class="chain__icon">05</div>
+
+                    <h3>Embalagem</h3>
+
+                    <p>
+                        Caixa individual com identidade GLIN ICE,
+                        manual de uso e selo de garantia.
+                    </p>
+
+                    <span class="chain__cost">
+                        ≈ 9% do custo unitário
+                    </span>
+                </div>
+
+
+                <div class="chain__step">
+                    <span class="chain__num">06</span>
+
+                    <div class="chain__icon">06</div>
+
+                    <h3>Distribuição</h3>
+
+                    <p>
+                        Logística até o centro de expedição e,
+                        depois, até o cliente final.
+                    </p>
+
+                    <span class="chain__cost">
+                        ≈ 9% do custo unitário
+                    </span>
+                </div>
+
+
+                <div class="chain__step chain__step--final">
+
+                    <span class="chain__num">07</span>
+
+                    <div class="chain__icon">07</div>
+
+                    <h3>Cliente</h3>
+
+                    <p>
+                        Produto pronto para o uso diário.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= VIABILIDADE ================= -->
+
+        <section class="section" id="viabilidade">
+
+            <div class="section__head">
+
+                <p class="eyebrow">
+                    Formação de preço
+                </p>
+
+                <h2>A conta que faz a GLIN ICE acontecer</h2>
+
+                <p class="section__lead">
+                    Todo produto vendido carrega, além do custo de fabricação,
+                    uma série de descontos obrigatórios sobre o preço final.
+                </p>
+
+            </div>
+
+
+            <div class="tax-grid" id="tributacao">
+
+                <div class="tax-card">
+
+                    <span class="tax-card__label">
+                        Impostos / nota fiscal
+                    </span>
+
+                    <strong class="tax-card__value">
+                        6%
+                    </strong>
+
+                    <p>
+                        Percentual aplicado sobre o preço de venda para emissão
+                        de nota fiscal e recolhimento tributário.
+                    </p>
+
+                </div>
+
+
+                <div class="tax-card">
+
+                    <span class="tax-card__label">
+                        Garantia
+                    </span>
+
+                    <strong class="tax-card__value">
+                        5%
+                    </strong>
+
+                    <p>
+                        Reserva para trocas, defeitos de fabricação
+                        e atendimento pós-venda.
+                    </p>
+
+                </div>
+
+
+                <div class="tax-card">
+
+                    <span class="tax-card__label">
+                        Taxas de pagamento
+                    </span>
+
+                    <div class="tax-row">
+                        <span>PIX</span>
+                        <strong>1%</strong>
+                    </div>
+
+                    <div class="tax-row">
+                        <span>Débito</span>
+                        <strong>3% – 5%</strong>
+                    </div>
+
+                    <div class="tax-row">
+                        <span>Crédito</span>
+                        <strong>8% – 12%</strong>
+                    </div>
+
+                    <p>
+                        As taxas variam conforme a forma de pagamento.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="tax-note">
+                ⚠️ Estes percentuais não são lucro — são custos que saem
+                do preço de venda antes de qualquer margem chegar ao caixa da GLIN ICE.
+            </div>
+
+
+            <!-- CALCULADORA -->
+
+            <div class="calc-panel">
+
+                <div>
+
+                    <h3>Preço real do produto</h3>
+
+                    <p class="calc-description">
+                        Ajuste as variáveis e veja o preço final necessário
+                        para que a GLIN ICE mantenha a margem desejada.
+                    </p>
+
+                    <div class="calc-controls">
+
+                        <label class="field">
+
+                            <span>Produto</span>
+
+                            <select id="calcProduct">
+
+                                <option value="45">
+                                    Garrafa Térmica 750ml — custo R$45
+                                </option>
+
+                                <option value="18">
+                                    Copo Térmico 473ml — custo R$18
+                                </option>
+
+                                <option value="95">
+                                    Cooler Térmico 20L — custo R$95
+                                </option>
+
+                                <option value="custom">
+                                    Personalizado
+                                </option>
+
+                            </select>
+
+                        </label>
+
+
+                        <label class="field" id="customCostField">
+
+                            <span>Custo de produção (R$)</span>
+
+                            <input type="number" id="calcCustom" value="45" min="1">
+
+                        </label>
+
+
+                        <label class="field">
+
+                            <span>Forma de pagamento</span>
+
+                            <select id="calcPayment">
+
+                                <option value="0.01">
+                                    PIX — 1%
+                                </option>
+
+                                <option value="0.04">
+                                    Débito — 4%
+                                </option>
+
+                                <option value="0.10" selected>
+                                    Crédito — 10%
+                                </option>
+
+                            </select>
+
+                        </label>
+
+
+                        <label class="field">
+
+                            <span>
+                                Margem de lucro desejada —
+                                <output id="marginOut">25%</output>
+                            </span>
+
+                            <input type="range" id="calcMargin" min="10" max="45" value="25">
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="calc-result">
+
+                    <span>
+                        Preço final sugerido
+                    </span>
+
+                    <strong id="resultPrice">
+                        R$ 0,00
+                    </strong>
+
+                    <div id="resultBreakdown" class="breakdown"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- GRÁFICO -->
+
+            <div class="chart-panel">
+
+                <div>
+
+                    <h3>
+                        Para onde vai cada R$ 1,00 vendido
+                    </h3>
+
+                    <p>
+                        Visualização da distribuição do preço de venda.
+                    </p>
+
+                    <canvas id="distChart" width="360" height="360">
+                    </canvas>
+
+                </div>
+
+                <ul id="distLegend" class="chart-legend"></ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MARKETING ================= -->
+
+        <section class="section" id="marketing">
+
+            <div class="section__head">
+
+                <p class="eyebrow">
+                    Estratégia
+                </p>
+
+                <h2>Marketing e crescimento</h2>
+
+                <p class="section__lead">
+                    A GLIN ICE utiliza estratégias digitais para alcançar consumidores
+                    que buscam praticidade, conservação térmica e design.
+                </p>
+
+            </div>
+
+            <div class="strategy-grid">
+
+                <article class="strategy-card">
+                    <span>01</span>
+                    <h3>Instagram</h3>
+                    <p>
+                        Conteúdo visual mostrando produtos e situações de uso.
+                    </p>
+                    <strong>R$ 500/mês</strong>
+                </article>
+
+                <article class="strategy-card">
+                    <span>02</span>
+                    <h3>Influenciadores</h3>
+                    <p>
+                        Parcerias com criadores de conteúdo relacionados a esporte,
+                        viagens e lifestyle.
+                    </p>
+                    <strong>R$ 800/mês</strong>
+                </article>
+
+                <article class="strategy-card">
+                    <span>03</span>
+                    <h3>Anúncios</h3>
+                    <p>
+                        Campanhas segmentadas para aumentar alcance e conversões.
+                    </p>
+                    <strong>R$ 1.000/mês</strong>
+                </article>
+
+                <article class="strategy-card">
+                    <span>04</span>
+                    <h3>Conteúdo</h3>
+                    <p>
+                        Vídeos e materiais educativos sobre conservação térmica.
+                    </p>
+                    <strong>R$ 300/mês</strong>
+                </article>
+
+                <article class="strategy-card">
+                    <span>05</span>
+                    <h3>Promoções</h3>
+                    <p>
+                        Kits e campanhas especiais para estimular compras.
+                    </p>
+                    <strong>R$ 400/mês</strong>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONCLUSÃO ================= -->
+
+        <section class="section">
+
+            <div class="section__head">
+
+                <p class="eyebrow">
+                    Resultado
+                </p>
+
+                <h2>Por que a GLIN ICE é viável?</h2>
+
+                <p class="section__lead">
+                    O modelo combina produto de alto valor percebido,
+                    custos controlados e diferentes canais de venda.
+                </p>
+
+            </div>
+
+            <div class="indicators">
+
+                <div class="indicator">
+                    <span>Produto principal</span>
+                    <strong>R$129,90</strong>
+                </div>
+
+                <div class="indicator">
+                    <span>Custo da garrafa</span>
+                    <strong>R$45</strong>
+                </div>
+
+                <div class="indicator">
+                    <span>Margem desejada</span>
+                    <strong>25%</strong>
+                </div>
+
+                <div class="indicator">
+                    <span>Impostos</span>
+                    <strong>6%</strong>
+                </div>
+
+                <div class="indicator">
+                    <span>Garantia</span>
+                    <strong>5%</strong>
+                </div>
+
+                <div class="indicator">
+                    <span>PIX</span>
+                    <strong>1%</strong>
+                </div>
+
+            </div>
+
+            <p class="disclaimer">
+                Os valores apresentados são estimativas utilizadas para fins
+                acadêmicos no trabalho de viabilidade financeira da GLIN ICE.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <strong class="nav__brand">
+            GLIN<span>ICE</span>
+        </strong>
+
+        <p>
+            Frio que dura. Negócio que funciona.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
